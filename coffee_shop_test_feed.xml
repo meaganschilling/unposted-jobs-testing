@@ -2,7 +2,7 @@
 <jobs>
   <job>
     <source_id>ecd46ca03022483fbb43ece90da970bd</source_id>
-    <unique_id>COFFEE-UJ-TEST-001</unique_id>
+    <unique_id>P4-98765001-1</unique_id>
     <requisition_id>COFFEE-UJ-TEST-001</requisition_id>
     <public_requisition_id>COFFEE-UJ-TEST-001</public_requisition_id>
     <job_code>CAFE-001</job_code>
@@ -26,9 +26,18 @@
     <location>
       <item>
         <location_id>LHC</location_id>
-        <location_name>LHC</location_name>
+        <location_name>Lake Havasu City</location_name>
         <job_loc_code>LHC</job_loc_code>
         <is_remote>False</is_remote>
+        <street_address>3300 Poppy Trail PL</street_address>
+        <city>Lake Havasu City</city>
+        <state>Arizona</state>
+        <state_abbr>AZ</state_abbr>
+        <zip_code>86406</zip_code>
+        <country>United States</country>
+        <country_abbr>US</country_abbr>
+        <text>3300 Poppy Trail PL, Lake Havasu City AZ 86406, United States</text>
+        <parsed_text>3300 Poppy Trail PL, Lake Havasu City AZ 86406, United States</parsed_text>
       </item>
     </location>
     <is_remote>False</is_remote>
@@ -45,7 +54,7 @@
   </job>
   <job>
     <source_id>50dac71120d9477ca97a067462510ac0</source_id>
-    <unique_id>COFFEE-UJ-TEST-002</unique_id>
+    <unique_id>P4-98765002-1</unique_id>
     <requisition_id>COFFEE-UJ-TEST-002</requisition_id>
     <public_requisition_id>COFFEE-UJ-TEST-002</public_requisition_id>
     <job_code>CAFE-002</job_code>
@@ -69,9 +78,18 @@
     <location>
       <item>
         <location_id>LHC</location_id>
-        <location_name>LHC</location_name>
+        <location_name>Lake Havasu City</location_name>
         <job_loc_code>LHC</job_loc_code>
         <is_remote>False</is_remote>
+        <street_address>3300 Poppy Trail PL</street_address>
+        <city>Lake Havasu City</city>
+        <state>Arizona</state>
+        <state_abbr>AZ</state_abbr>
+        <zip_code>86406</zip_code>
+        <country>United States</country>
+        <country_abbr>US</country_abbr>
+        <text>3300 Poppy Trail PL, Lake Havasu City AZ 86406, United States</text>
+        <parsed_text>3300 Poppy Trail PL, Lake Havasu City AZ 86406, United States</parsed_text>
       </item>
     </location>
     <is_remote>False</is_remote>
@@ -88,7 +106,7 @@
   </job>
   <job>
     <source_id>563344bb402b43e1bd98a8746fa35111</source_id>
-    <unique_id>COFFEE-UJ-TEST-003</unique_id>
+    <unique_id>P4-98765003-1</unique_id>
     <requisition_id>COFFEE-UJ-TEST-003</requisition_id>
     <public_requisition_id>COFFEE-UJ-TEST-003</public_requisition_id>
     <job_code>CAFE-003</job_code>
@@ -115,6 +133,15 @@
         <location_name>Scottsdale</location_name>
         <job_loc_code>Scottsdale</job_loc_code>
         <is_remote>False</is_remote>
+        <street_address>6390 E Thomas Rd</street_address>
+        <city>Scottsdale</city>
+        <state>Arizona</state>
+        <state_abbr>AZ</state_abbr>
+        <zip_code>85251</zip_code>
+        <country>United States</country>
+        <country_abbr>US</country_abbr>
+        <text>6390 E Thomas Rd, Scottsdale AZ 85251, United States</text>
+        <parsed_text>6390 E Thomas Rd, Scottsdale AZ 85251, United States</parsed_text>
       </item>
     </location>
     <is_remote>False</is_remote>
@@ -131,7 +158,7 @@
   </job>
   <job>
     <source_id>20a9975a6a9b4f19b39621db7e02f7f5</source_id>
-    <unique_id>COFFEE-UJ-TEST-004</unique_id>
+    <unique_id>P4-98765004-1</unique_id>
     <requisition_id>COFFEE-UJ-TEST-004</requisition_id>
     <public_requisition_id>COFFEE-UJ-TEST-004</public_requisition_id>
     <job_code>CAFE-004</job_code>
@@ -158,6 +185,15 @@
         <location_name>Scottsdale</location_name>
         <job_loc_code>Scottsdale</job_loc_code>
         <is_remote>False</is_remote>
+        <street_address>6390 E Thomas Rd</street_address>
+        <city>Scottsdale</city>
+        <state>Arizona</state>
+        <state_abbr>AZ</state_abbr>
+        <zip_code>85251</zip_code>
+        <country>United States</country>
+        <country_abbr>US</country_abbr>
+        <text>6390 E Thomas Rd, Scottsdale AZ 85251, United States</text>
+        <parsed_text>6390 E Thomas Rd, Scottsdale AZ 85251, United States</parsed_text>
       </item>
     </location>
     <is_remote>False</is_remote>
@@ -174,7 +210,7 @@
   </job>
   <job>
     <source_id>6d4e58fe2a164dea820d764a4ee9f7d9</source_id>
-    <unique_id>COFFEE-UJ-TEST-005</unique_id>
+    <unique_id>P4-98765005-1</unique_id>
     <requisition_id>COFFEE-UJ-TEST-005</requisition_id>
     <public_requisition_id>COFFEE-UJ-TEST-005</public_requisition_id>
     <job_code>CAFE-005</job_code>
@@ -201,6 +237,15 @@
         <location_name>Scottsdale</location_name>
         <job_loc_code>Scottsdale</job_loc_code>
         <is_remote>False</is_remote>
+        <street_address>6390 E Thomas Rd</street_address>
+        <city>Scottsdale</city>
+        <state>Arizona</state>
+        <state_abbr>AZ</state_abbr>
+        <zip_code>85251</zip_code>
+        <country>United States</country>
+        <country_abbr>US</country_abbr>
+        <text>6390 E Thomas Rd, Scottsdale AZ 85251, United States</text>
+        <parsed_text>6390 E Thomas Rd, Scottsdale AZ 85251, United States</parsed_text>
       </item>
     </location>
     <is_remote>False</is_remote>
