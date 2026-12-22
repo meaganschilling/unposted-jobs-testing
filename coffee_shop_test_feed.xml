@@ -260,7 +260,6 @@
     <hotjob>NO</hotjob>
     <apply_url><![CDATA[https://example.invalid/jobs/COFFEE-UJ-TEST-005]]></apply_url>
   </job>
-
   <job>
     <source_id>8c47e26b91fa4d03a572e8c196bd405f</source_id>
     <unique_id>P4-98765006-1</unique_id>
