@@ -1,0 +1,218 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<jobs>
+  <job>
+    <source_id>ecd46ca03022483fbb43ece90da970bd</source_id>
+    <unique_id>COFFEE-UJ-TEST-001</unique_id>
+    <requisition_id>COFFEE-UJ-TEST-001</requisition_id>
+    <public_requisition_id>COFFEE-UJ-TEST-001</public_requisition_id>
+    <job_code>CAFE-001</job_code>
+    <title>Barista</title>
+    <categories>
+      <category>Coffee Shop</category>
+    </categories>
+    <department>Cafe Operations</department>
+    <description>Prepare espresso drinks and serve guests.</description>
+    <requirements>Customer service and teamwork.</requirements>
+    <employment>
+      <status>
+        <item>HOURLY</item>
+      </status>
+    </employment>
+    <company>
+      <name>Coffee Shop Test</name>
+      <brand>Coffee Shop Test</brand>
+      <id>COFFEE-UJ-TEST</id>
+    </company>
+    <location>
+      <item>
+        <location_id>LHC</location_id>
+        <location_name>LHC</location_name>
+        <job_loc_code>LHC</job_loc_code>
+        <is_remote>False</is_remote>
+      </item>
+    </location>
+    <is_remote>False</is_remote>
+    <is_company_confidential>False</is_company_confidential>
+    <is_job_confidential>False</is_job_confidential>
+    <is_internal>False</is_internal>
+    <posting_type>2</posting_type>
+    <job_type>4</job_type>
+    <lang>en</lang>
+    <unposted_job>False</unposted_job>
+    <languages>['en']</languages>
+    <hotjob>NO</hotjob>
+    <apply_url><![CDATA[https://example.invalid/jobs/COFFEE-UJ-TEST-001]]></apply_url>
+  </job>
+  <job>
+    <source_id>50dac71120d9477ca97a067462510ac0</source_id>
+    <unique_id>COFFEE-UJ-TEST-002</unique_id>
+    <requisition_id>COFFEE-UJ-TEST-002</requisition_id>
+    <public_requisition_id>COFFEE-UJ-TEST-002</public_requisition_id>
+    <job_code>CAFE-002</job_code>
+    <title>Shift Supervisor</title>
+    <categories>
+      <category>Coffee Shop</category>
+    </categories>
+    <department>Cafe Operations</department>
+    <description>Lead daily shifts and support baristas.</description>
+    <requirements>Customer service and teamwork.</requirements>
+    <employment>
+      <status>
+        <item>HOURLY</item>
+      </status>
+    </employment>
+    <company>
+      <name>Coffee Shop Test</name>
+      <brand>Coffee Shop Test</brand>
+      <id>COFFEE-UJ-TEST</id>
+    </company>
+    <location>
+      <item>
+        <location_id>LHC</location_id>
+        <location_name>LHC</location_name>
+        <job_loc_code>LHC</job_loc_code>
+        <is_remote>False</is_remote>
+      </item>
+    </location>
+    <is_remote>False</is_remote>
+    <is_company_confidential>False</is_company_confidential>
+    <is_job_confidential>False</is_job_confidential>
+    <is_internal>False</is_internal>
+    <posting_type>2</posting_type>
+    <job_type>4</job_type>
+    <lang>en</lang>
+    <unposted_job>True</unposted_job>
+    <languages>['en']</languages>
+    <hotjob>NO</hotjob>
+    <apply_url><![CDATA[https://example.invalid/jobs/COFFEE-UJ-TEST-002]]></apply_url>
+  </job>
+  <job>
+    <source_id>563344bb402b43e1bd98a8746fa35111</source_id>
+    <unique_id>COFFEE-UJ-TEST-003</unique_id>
+    <requisition_id>COFFEE-UJ-TEST-003</requisition_id>
+    <public_requisition_id>COFFEE-UJ-TEST-003</public_requisition_id>
+    <job_code>CAFE-003</job_code>
+    <title>Coffee Shop Manager</title>
+    <categories>
+      <category>Coffee Shop</category>
+    </categories>
+    <department>Cafe Operations</department>
+    <description>Manage store operations and coach the team.</description>
+    <requirements>Customer service and teamwork.</requirements>
+    <employment>
+      <status>
+        <item>HOURLY</item>
+      </status>
+    </employment>
+    <company>
+      <name>Coffee Shop Test</name>
+      <brand>Coffee Shop Test</brand>
+      <id>COFFEE-UJ-TEST</id>
+    </company>
+    <location>
+      <item>
+        <location_id>Scottsdale</location_id>
+        <location_name>Scottsdale</location_name>
+        <job_loc_code>Scottsdale</job_loc_code>
+        <is_remote>False</is_remote>
+      </item>
+    </location>
+    <is_remote>False</is_remote>
+    <is_company_confidential>False</is_company_confidential>
+    <is_job_confidential>False</is_job_confidential>
+    <is_internal>False</is_internal>
+    <posting_type>2</posting_type>
+    <job_type>4</job_type>
+    <lang>en</lang>
+    <unposted_job>False</unposted_job>
+    <languages>['en']</languages>
+    <hotjob>NO</hotjob>
+    <apply_url><![CDATA[https://example.invalid/jobs/COFFEE-UJ-TEST-003]]></apply_url>
+  </job>
+  <job>
+    <source_id>20a9975a6a9b4f19b39621db7e02f7f5</source_id>
+    <unique_id>COFFEE-UJ-TEST-004</unique_id>
+    <requisition_id>COFFEE-UJ-TEST-004</requisition_id>
+    <public_requisition_id>COFFEE-UJ-TEST-004</public_requisition_id>
+    <job_code>CAFE-004</job_code>
+    <title>Bakery Associate</title>
+    <categories>
+      <category>Coffee Shop</category>
+    </categories>
+    <department>Cafe Operations</department>
+    <description>Prepare pastries and maintain bakery displays.</description>
+    <requirements>Customer service and teamwork.</requirements>
+    <employment>
+      <status>
+        <item>HOURLY</item>
+      </status>
+    </employment>
+    <company>
+      <name>Coffee Shop Test</name>
+      <brand>Coffee Shop Test</brand>
+      <id>COFFEE-UJ-TEST</id>
+    </company>
+    <location>
+      <item>
+        <location_id>Scottsdale</location_id>
+        <location_name>Scottsdale</location_name>
+        <job_loc_code>Scottsdale</job_loc_code>
+        <is_remote>False</is_remote>
+      </item>
+    </location>
+    <is_remote>False</is_remote>
+    <is_company_confidential>False</is_company_confidential>
+    <is_job_confidential>False</is_job_confidential>
+    <is_internal>False</is_internal>
+    <posting_type>2</posting_type>
+    <job_type>4</job_type>
+    <lang>en</lang>
+    <unposted_job>True</unposted_job>
+    <languages>['en']</languages>
+    <hotjob>NO</hotjob>
+    <apply_url><![CDATA[https://example.invalid/jobs/COFFEE-UJ-TEST-004]]></apply_url>
+  </job>
+  <job>
+    <source_id>6d4e58fe2a164dea820d764a4ee9f7d9</source_id>
+    <unique_id>COFFEE-UJ-TEST-005</unique_id>
+    <requisition_id>COFFEE-UJ-TEST-005</requisition_id>
+    <public_requisition_id>COFFEE-UJ-TEST-005</public_requisition_id>
+    <job_code>CAFE-005</job_code>
+    <title>Cafe Team Member</title>
+    <categories>
+      <category>Coffee Shop</category>
+    </categories>
+    <department>Cafe Operations</department>
+    <description>Assist guests and maintain a welcoming cafe.</description>
+    <requirements>Customer service and teamwork.</requirements>
+    <employment>
+      <status>
+        <item>HOURLY</item>
+      </status>
+    </employment>
+    <company>
+      <name>Coffee Shop Test</name>
+      <brand>Coffee Shop Test</brand>
+      <id>COFFEE-UJ-TEST</id>
+    </company>
+    <location>
+      <item>
+        <location_id>Scottsdale</location_id>
+        <location_name>Scottsdale</location_name>
+        <job_loc_code>Scottsdale</job_loc_code>
+        <is_remote>False</is_remote>
+      </item>
+    </location>
+    <is_remote>False</is_remote>
+    <is_company_confidential>False</is_company_confidential>
+    <is_job_confidential>False</is_job_confidential>
+    <is_internal>False</is_internal>
+    <posting_type>2</posting_type>
+    <job_type>4</job_type>
+    <lang>en</lang>
+    <unposted_job>False</unposted_job>
+    <languages>['en']</languages>
+    <hotjob>NO</hotjob>
+    <apply_url><![CDATA[https://example.invalid/jobs/COFFEE-UJ-TEST-005]]></apply_url>
+  </job>
+</jobs>
