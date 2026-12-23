@@ -208,4 +208,108 @@
     <hotjob>NO</hotjob>
     <apply_url><![CDATA[https://example.invalid/jobs/COFFEE-UJ-TEST-006]]></apply_url>
   </job>
+  <job>
+    <source_id>563344bb402b43e1bd98a8746fa35111</source_id>
+    <unique_id>P4-98765003-1</unique_id>
+    <requisition_id>COFFEE-UJ-TEST-003</requisition_id>
+    <public_requisition_id>COFFEE-UJ-TEST-003</public_requisition_id>
+    <job_code>CAFE-003</job_code>
+    <title>Coffee Shop Manager</title>
+    <categories>
+      <category>Coffee Shop</category>
+    </categories>
+    <department>Cafe Operations</department>
+    <description>Manage store operations and coach the team.</description>
+    <requirements>Customer service and teamwork.</requirements>
+    <employment>
+      <status>
+        <item>HOURLY</item>
+      </status>
+    </employment>
+    <company>
+      <name>Coffee Shop Test</name>
+      <brand>Coffee Shop Test</brand>
+      <id>COFFEE-UJ-TEST</id>
+    </company>
+    <location>
+      <item>
+        <location_id>Scottsdale</location_id>
+        <location_name>Scottsdale</location_name>
+        <job_loc_code>Scottsdale</job_loc_code>
+        <is_remote>False</is_remote>
+        <street_address>6390 E Thomas Rd</street_address>
+        <city>Scottsdale</city>
+        <state>Arizona</state>
+        <state_abbr>AZ</state_abbr>
+        <zip_code>85251</zip_code>
+        <country>United States</country>
+        <country_abbr>US</country_abbr>
+        <text>6390 E Thomas Rd, Scottsdale AZ 85251, United States</text>
+        <parsed_text>6390 E Thomas Rd, Scottsdale AZ 85251, United States</parsed_text>
+      </item>
+    </location>
+    <is_remote>False</is_remote>
+    <is_company_confidential>False</is_company_confidential>
+    <is_job_confidential>False</is_job_confidential>
+    <is_internal>False</is_internal>
+    <posting_type>2</posting_type>
+    <job_type>4</job_type>
+    <lang>en</lang>
+    <unposted_job>False</unposted_job>
+    <languages>[‘en’]</languages>
+    <hotjob>NO</hotjob>
+    <apply_url><![CDATA[https://example.invalid/jobs/COFFEE-UJ-TEST-003]]></apply_url>
+  </job>
+  <job>
+    <source_id>20a9975a6a9b4f19b39621db7e02f7f5</source_id>
+    <unique_id>P4-98765004-1</unique_id>
+    <requisition_id>COFFEE-UJ-TEST-004</requisition_id>
+    <public_requisition_id>COFFEE-UJ-TEST-004</public_requisition_id>
+    <job_code>CAFE-004</job_code>
+    <title>Bakery Associate</title>
+    <categories>
+      <category>Coffee Shop</category>
+    </categories>
+    <department>Cafe Operations</department>
+    <description>Prepare pastries and maintain bakery displays.</description>
+    <requirements>Customer service and teamwork.</requirements>
+    <employment>
+      <status>
+        <item>HOURLY</item>
+      </status>
+    </employment>
+    <company>
+      <name>Coffee Shop Test</name>
+      <brand>Coffee Shop Test</brand>
+      <id>COFFEE-UJ-TEST</id>
+    </company>
+    <location>
+      <item>
+        <location_id>Scottsdale</location_id>
+        <location_name>Scottsdale</location_name>
+        <job_loc_code>Scottsdale</job_loc_code>
+        <is_remote>False</is_remote>
+        <street_address>6390 E Thomas Rd</street_address>
+        <city>Scottsdale</city>
+        <state>Arizona</state>
+        <state_abbr>AZ</state_abbr>
+        <zip_code>85251</zip_code>
+        <country>United States</country>
+        <country_abbr>US</country_abbr>
+        <text>6390 E Thomas Rd, Scottsdale AZ 85251, United States</text>
+        <parsed_text>6390 E Thomas Rd, Scottsdale AZ 85251, United States</parsed_text>
+      </item>
+    </location>
+    <is_remote>False</is_remote>
+    <is_company_confidential>False</is_company_confidential>
+    <is_job_confidential>False</is_job_confidential>
+    <is_internal>False</is_internal>
+    <posting_type>2</posting_type>
+    <job_type>4</job_type>
+    <lang>en</lang>
+    <unposted_job>True</unposted_job>
+    <languages>[‘en’]</languages>
+    <hotjob>NO</hotjob>
+    <apply_url><![CDATA[https://example.invalid/jobs/COFFEE-UJ-TEST-004]]></apply_url>
+  </job>
 </jobs>
