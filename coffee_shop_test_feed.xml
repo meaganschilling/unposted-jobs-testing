@@ -151,7 +151,7 @@
     <posting_type>2</posting_type>
     <job_type>4</job_type>
     <lang>en</lang>
-    <unposted_job>True</unposted_job>
+    <unposted_job>False</unposted_job>
     <languages>['en']</languages>
     <hotjob>NO</hotjob>
     <apply_url><![CDATA[https://example.invalid/jobs/COFFEE-UJ-TEST-005]]></apply_url>
